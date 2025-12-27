@@ -7,7 +7,7 @@ export default function Home() {
 		<>
 			<div className="home-posts-area">
 				<div className="post-box">
-					<h3>Lorem ipsum dolor sit amet.</h3>
+					<Link>Lorem ipsum dolor sit amet.</Link>
 					<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora dignissimos corrupti fuga tempore assumenda explicabo? Voluptatem quam sint perspiciatis eveniet tempore, quaerat numquam cupiditate!</p>
 					<div className="who-shared">
 						<Link>yasiralakus</Link>
@@ -15,7 +15,7 @@ export default function Home() {
 					</div>
 				</div>
 				<div className="post-box">
-					<h3>Derbi öncesi teknik direktör açıklaması</h3>
+					<Link>Derbi öncesi teknik direktör açıklaması</Link>
 					<p>Takımın son durumu hakkında yapılan açıklamalar taraftarları ikiye böldü. Maç öncesi atmosfer giderek geriliyor.</p>
 					<div className="who-shared">
 						<Link>falanfilan</Link>
@@ -24,7 +24,7 @@ export default function Home() {
 				</div>
 
 				<div className="post-box">
-					<h3>Genç yıldızdan Avrupa sinyali</h3>
+					<Link>Genç yıldızdan Avrupa sinyali</Link>
 					<p>Son haftalardaki performansıyla dikkat çeken futbolcu, büyük kulüplerin radarına girmeyi başardı.</p>
 					<div className="who-shared">
 						<Link>internazionale</Link>
@@ -33,7 +33,7 @@ export default function Home() {
 				</div>
 
 				<div className="post-box">
-					<h3>Hakem kararları yeniden tartışılıyor</h3>
+					<Link>Hakem kararları yeniden tartışılıyor</Link>
 					<p>Maçın ardından verilen kararlar futbol kamuoyunda geniş yankı uyandırdı ve sosyal medyada gündem oldu.</p>
 					<div className="who-shared">
 						<Link>fc_barca</Link>
@@ -42,7 +42,7 @@ export default function Home() {
 				</div>
 
 				<div className="post-box">
-					<h3>Transfer döneminde sürpriz hamle</h3>
+					<Link>Transfer döneminde sürpriz hamle</Link>
 					<p>Kulübün yaptığı son dakika transferi taraftarları heyecanlandırırken rakiplerde şaşkınlık yarattı.</p>
 					<div className="who-shared">
 						<Link>yasiralakus</Link>
@@ -51,7 +51,7 @@ export default function Home() {
 				</div>
 
 				<div className="post-box">
-					<h3>Şampiyonluk yarışında kritik hafta</h3>
+					<Link>Şampiyonluk yarışında kritik hafta</Link>
 					<p>Ligde zirveyi yakından ilgilendiren karşılaşmalar öncesi puan hesapları yeniden yapılmaya başlandı.</p>
 					<div className="who-shared">
 						<Link>yasiralakus</Link>
@@ -60,7 +60,7 @@ export default function Home() {
 				</div>
 
 				<div className="post-box">
-					<h3>Taraftarlardan yönetime sert tepki</h3>
+					<Link>Taraftarlardan yönetime sert tepki</Link>
 					<p>Alınan kötü sonuçların ardından tribünlerde ve sosyal medyada yönetim eleştirileri arttı.</p>
 					<div className="who-shared">
 						<Link>yasiralakus</Link>
